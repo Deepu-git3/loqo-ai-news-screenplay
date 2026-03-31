@@ -1,0 +1,10 @@
+langgraph
+langchain-google-genai
+langchain-core
+langfuse
+newspaper3k
+beautifulsoup4
+python-dotenv
+requests
+lxml
+Pillow

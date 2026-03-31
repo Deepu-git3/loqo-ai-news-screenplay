@@ -1,0 +1,7 @@
+.env
+vertex_ai_app_key.json
+__pycache__/
+.venv/
+*.pyc
+*.pyo
+output/
